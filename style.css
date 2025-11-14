@@ -1,0 +1,126 @@
+/* Nuevo estilo moderno y estético */
+body {
+    font-family: 'Open Sans', sans-serif; /* Fuente moderna y legible */
+    line-height: 1.6;
+    background-color: #eef2f6; /* Fondo gris muy claro para un toque suave */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px; /* Un poco más ancho para más espacio */
+    margin: 30px auto;
+    padding: 40px 50px;
+    background-color: #ffffff;
+    border-radius: 12px; /* Esquinas más redondeadas */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1); /* Sombra más pronunciada pero suave */
+}
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif; /* Fuente de título elegante */
+    color: #2c3e50; /* Azul oscuro casi negro */
+    font-weight: 700; /* Negrita para los títulos */
+}
+h1 {
+    text-align: center;
+    color: #3498db; /* Azul vibrante para el título principal */
+    border-bottom: 3px solid #3498db; /* Línea azul más gruesa */
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    font-size: 2.8em; /* Título más grande */
+}
+h2 {
+    color: #2980b9; /* Azul ligeramente más claro */
+    border-bottom: 1px solid #d0e0f0; /* Línea sutil */
+    padding-bottom: 10px;
+    margin-top: 55px; /* Más espacio antes de los subtítulos */
+    font-size: 2em;
+}
+h3 {
+    color: #34495e; /* Gris azulado */
+    margin-top: 35px;
+    border-left: 4px solid #3498db; /* Barra lateral azul */
+    padding-left: 15px;
+    font-size: 1.5em;
+}
+p, li {
+    font-size: 1.05em; /* Texto un poco más grande */
+    color: #444;
+}
+ul, ol {
+    padding-left: 35px; /* Más indentación */
+    margin-bottom: 20px;
+}
+ul li, ol li {
+    margin-bottom: 8px; /* Espacio entre ítems de lista */
+}
+.cover-details {
+    text-align: center;
+    font-size: 1.2em; /* Texto de portada más grande */
+    margin-bottom: 40px;
+    line-height: 1.8; /* Mayor espacio entre líneas */
+}
+.cover-details p {
+    margin: 8px 0;
+    color: #555;
+}
+.cover-details strong {
+    color: #2c3e50;
+}
+a {
+    color: #3498db; /* Enlaces azules */
+    text-decoration: none;
+    font-weight: 600; /* Negrita media */
+    transition: color 0.3s ease; /* Transición suave para el hover */
+}
+a:hover {
+    text-decoration: underline;
+    color: #2980b9; /* Azul más oscuro al pasar el mouse */
+}
+.bibliography li {
+    word-wrap: break-word; 
+    margin-bottom: 12px;
+}
+#indice-lista {
+    list-style: none; /* Quitar viñetas predeterminadas */
+    padding-left: 0;
+    text-align: center; /* Centrar el índice */
+}
+#indice-lista li { 
+    margin-bottom: 15px;
+    font-size: 1.25em; /* Letra más grande para los ítems del índice */
+}
+#indice-lista a {
+    display: inline-block; /* Para que el padding y margin funcionen bien */
+    padding: 10px 20px;
+    background-color: #ecf0f1; /* Fondo claro para los enlaces del índice */
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    width: 70%; /* Ancho de los botones del índice */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+#indice-lista a:hover {
+    background-color: #dbe4e8; /* Fondo un poco más oscuro al pasar el mouse */
+    color: #2c3e50;
+    transform: translateY(-2px); /* Efecto de "levantar" */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none; /* Asegurar que no se subraye */
+}
+.nav-volver {
+    display: block;
+    margin-top: 50px;
+    font-size: 1.3em;
+    font-weight: 700;
+    text-align: center;
+    background-color: #3498db; /* Azul para el botón de volver */
+    color: #ffffff; /* Texto blanco */
+    padding: 15px 25px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.nav-volver:hover {
+    background-color: #2980b9; /* Azul más oscuro al pasar el mouse */
+    text-decoration: none;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
